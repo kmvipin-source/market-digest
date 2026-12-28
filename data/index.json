@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "id": "2026-12-28-1552-full",
+   "label": "Mon 28 Dec 15:52 IST · Full digest",
+   "date": "2026-12-28",
+   "generatedAt": "2026-12-28T10:40:55Z",
+   "mode": "full",
+   "count": 200,
+   "counts": {
+    "deals": 34,
+    "global": 9,
+    "mna": 5,
+    "orders": 7,
+    "other": 31,
+    "results": 15,
+    "movers": 11,
+    "policy": 5,
+    "ratings": 2,
+    "actions": 5,
+    "calendar": 54,
+    "ipo": 22
+   }
+  },
+  {
    "id": "2026-12-25-1629-full",
    "label": "Fri 25 Dec 16:29 IST · Full digest",
    "date": "2026-12-25",
@@ -2026,5 +2048,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-25T11:16:45Z"
+ "updatedAt": "2026-12-28T10:40:55Z"
 }
